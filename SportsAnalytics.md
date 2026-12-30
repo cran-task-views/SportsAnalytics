@@ -48,11 +48,11 @@ Contributions are always welcome, and encouraged---please see the linked GitHub 
 -   `r pkg("worldfootballR")` provides clean and tidy football data from a number of popular sites, including [FBref](https://fbref.com/en/), transfer and valuations data from [Transfermarkt](https://www.transfermarkt.com/) and shooting location data from [Understat](https://understat.com/) and [fotmob](https://www.fotmob.com/).
 -   `r pkg("socceR")` provides functions for evaluating soccer predictions and simulating results from soccer matches and tournament.
 -   `r pkg("ggsoccer")` provides functions for visualizing soccer event data in **ggplot2**.
--   `r pkg("footballpenaltiesBL")` contains data and plotting functions for analyzing penalty kicks in the [German Men's Bundesliga](https://www.bundesliga.com/) from 1963-64 to 2016-17.
+-   `r pkg("footballpenaltiesBL")` contains data and plotting functions for analyzing penalty kicks in the [German Men's Bundesliga](https://www.bundesliga.com/) from 1963--64 to 2016--17.
 -   `r pkg("footBayes")` consists of functions for fitting widely known soccer models (double Poisson, bivariate Poisson, Skellam, Student's t) through Hamiltonian Monte Carlo and Maximum Likelihood estimation approaches using Stan. The package also provides tools for visualizing team strengths and predicting match outcomes.
 -   `r pkg("itscalledsoccer")` enables access to American soccer (MLS, NWSL, and USL) data through the [American Soccer Analysis app API](https://app.americansocceranalysis.com/).
 -   `r pkg("FPLdata")` contains functions for retrieving player attributes on [Fantasy Premier League](https://fantasy.premierleague.com/).
--   `r pkg("EUfootball")` provides European football match results for top leagues in England, France, Germany, Italy, Spain, Netherlands, and Turkey from 2010-2011 to 2019-2020.
+-   `r pkg("EUfootball")` provides European football match results for top leagues in England, France, Germany, Italy, Spain, Netherlands, and Turkey from 2010--2011 to 2019--2020.
 -   `r pkg("bundesligR")` contains all final standings of the Bundesliga in Germany from 1964 to 2016.
 -   `r pkg("ggfootball")` scrapes football match shots data from [Understat](https://understat.com/) and visualizes it using interactive plots: A detailed shot map displaying the location, type, and xG value of shots taken by both teams, and an xG timeline chart showing the cumulative xG for each team over time, annotated with the details of scored goals.
 -   `r pkg("indonesiaFootballScoutR")` provides functions to extract data from Indonesian football leagues and perform scouting analysis.
