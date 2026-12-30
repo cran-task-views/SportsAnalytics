@@ -3,7 +3,7 @@ name: SportsAnalytics
 topic: Sports Analytics
 maintainer: Benjamin S. Baumer, Quang Nguyen, Gregory J. Matthews
 email: ben.baumer@gmail.com
-version: 2026-06-14
+version: 2026-12-30
 source: https://github.com/cran-task-views/SportsAnalytics/
 ---
 
@@ -25,19 +25,20 @@ Most packages provide functionality for some combination of:
 
 The list of packages is aspirationally comprehensive.
 If there is a sports analytics package on CRAN that we have missed, please let us know.
-Contributions are always welcome, and encouraged -- please see the linked GitHub repository for details.
+Contributions are always welcome, and encouraged---please see the linked GitHub repository for details.
 
 ### Sport-Specific Packages
 
 #### American Football 🏈
 
--   `r pkg("nflverse", priority = "core")` is a collection of packages for obtaining and analyzing NFL data. The core `r pkg("nflverse")` includes `r pkg("nflfastR")`, `r pkg("nflseedR")`, `r pkg("nfl4th")`, `r pkg("nflreadr")`, and `r pkg("nflplotR")`.
+-   `r pkg("nflverse", priority = "core")` is a collection of packages for NFL analytics. The core [nflverse](https://nflverse.com) includes `r pkg("nflfastR")`, `r pkg("nflseedR")`, `r pkg("nfl4th")`, `r pkg("nflreadr")`, and `r pkg("nflplotR")`.
 -   `r pkg("nflfastR")` contains functions to efficiently scrape NFL play-by-play data from 1999 to present. It is similar to [nflscrapR](https://github.com/maksimhorowitz/nflscrapR), but much faster. All models required by `r pkg("nflfastR")` are hosted in `r pkg("fastrmodels")`.
 -   `r pkg("nflreadr")` efficiently downloads data from **GitHub** repositories of the [nflverse](https://github.com/nflverse) project, including pre-computed `r pkg("nflfastR")` data frames.
 -   `r pkg("nfl4th")` consists of functions to calculate optimal Fourth Down decisions in the National Football League. Data on 4th downs is collected from [NFL](https://www.nfl.com/) and [ESPN](https://www.espn.com/).
 -   `r pkg("nflseedR")` contains functions for ranking NFL teams based on the complex NFL tie breaking rules. It includes division ranking, playoff seeding, and draft order.
 -   `r pkg("nflplotR")` includes functions for making NFL data visualization in **ggplot2** easier.
 -   `r pkg("NFLSimulatoR")` consists of tools for simulating plays and drives, and furthermore evaluating in-game strategies in the NFL.
+-   `r pkg("nfldoinkeR")` loads NFL doink (kicks that hit a goalpost or crossbar) data from [Off the Upright](https://offtheupright.com).
 -   `r pkg("ffscrapr")` helps access various fantasy football APIs including MFL, Sleeper, ESPN, and Fleaflicker with a consistent interface and built-in authentication, rate-limiting, and caching.
 -   `r pkg("gsisdecoder")` contains functions to decode NFL Player IDs for use in conjunction with the `r pkg("nflfastR")` package.
 -   `r pkg("cfbfastR")` contains functions to efficiently scrape college football play-by-play data from 2004 to present. It is similar to [cfbscrapR](https://github.com/saiemgilani/cfbscrapR), and aims to be the collegiate analogue of `r pkg("nflfastR")`. The package also serves as a wrapper for the [College Football Data API](https://collegefootballdata.com/).
@@ -71,13 +72,13 @@ Contributions are always welcome, and encouraged -- please see the linked GitHub
 
 #### Basketball 🏀
 
+-   `r pkg("hoopR", priority = "core")` consists of functions for accessing men's college basketball and NBA data from various sources, including [ESPN](https://www.espn.com), [NBA Stats API](https://www.nba.com/stats), and [Ken Pomeroy's college basketball ratings](https://www.kenpom.com).
+-   `r pkg("wehoop", priority = "core")` provides functions for accessing women's college basketball and WNBA data from [ESPN](https://www.espn.com) and the [WNBA Stats API](https://stats.wnba.com).
 -   `r pkg("BAwiR")` is a collection of tools to analyze basketball data, with focus on data scraping and visualization.
 -   `r pkg("AdvancedBasketballStats")` provides functions to calculate and analyze basketball statistics for players, teams, lineups (quintets), and plays.
 -   `r pkg("uncmbb")` contains data on University of North Carolina (at Chapel Hill) Men's Basketball Results since the 1949--50 season.
 -   `r pkg("BasketballAnalyzeR")` accompanies the book [*Basketball Data Science With Applications in R*](https://www.routledge.com/Basketball-Data-Science-With-Applications-in-R/Zuccolotto-Manisera/p/book/9781138600799). This package includes data and functions to analyze and visualize basketball data.
 -   `r pkg("NBAloveR")` is an R interface to access basketball data from [Basketball Reference](https://www.basketball-reference.com) API. This package also contains functions to help users with analyzing basketball data.
--   `r pkg("hoopR", priority = "core")` consists of functions for accessing men's college basketball and NBA data from various sources, including [ESPN](https://www.espn.com), [NBA Stats API](https://www.nba.com/stats), and [Ken Pomeroy's college basketball ratings](https://www.kenpom.com).
--   `r pkg("wehoop", priority = "core")` provides functions for accessing women's college basketball and WNBA data from [ESPN](https://www.espn.com) and the [WNBA Stats API](https://stats.wnba.com).
 -   `r pkg("euroleaguer")` provides functions for retrieving data from EuroLeague and EuroCup API.
 -   `r pkg("nblR")` allows users to obtain play-by-play, shooting locations, and box score statistics for the [National Basketball League](https://nbl.com.au/) in Australia.
 -   `r pkg("ceblR")` provides box-score and play-by-play data from the [Canadian Elite Basketball League](https://www.cebl.ca).
@@ -121,6 +122,11 @@ Contributions are always welcome, and encouraged -- please see the linked GitHub
 -   `r pkg("nhlscraper")` wraps endpoints from the National Hockey League and ESPN. It includes play-by-play logs and odds from sports books.
 -   `r pkg("fastRhockey")` provides API wrappers for the NHL and the Professional Women's Hockey League (PWHL), formerly known as the Premier Hockey Federation (PHF).
 
+#### Olympics 🏅
+
+-   `r pkg("olympicAthletes")` provides athlete event data dating back to Athens 1896, covering both Summer and Winter Olympic Games. `r pkg("OlympicRshiny")` contains a Shiny application for exploring data from `r pkg("olympicAthletes")`.
+-   `r pkg("Paris2024Colours")` offers color palettes inspired by Paris 2024 Olympic and Paralympic Games.
+
 #### Rugby 🏉
 
 -   `r pkg("nrlR")` provides functions to scrape rugby data, including player statistics, match results, ladders, venues, and coaching data.
@@ -148,6 +154,7 @@ Contributions are always welcome, and encouraged -- please see the linked GitHub
 
 ### General
 
+-   `r pkg("sdvplotR", priority = "core")` offers sports team logos, colors, wordmarks, and player headshots across nearly 100 leagues, compatible with **ggplot2**, **gt**, and **reactable**.    
 -   `r pkg("teamcolors")` provides color palettes, **ggplot2** themes, **xaringan** themes, and logos for professional teams across a variety of sports and leagues. `r pkg("teamcolors")` was originally designed to create the data graphics in [Lopez, et al. (2018)](https://projecteuclid.org/journals/annals-of-applied-statistics/volume-12/issue-4/How-often-does-the-best-team-win-A-unified-approach/10.1214/18-AOAS1165) (`r doi("10.1214/18-AOAS1165")`).
 -   `r pkg("colorr")` contains color palettes for professional sports teams in the EPL, MLB, NBA, NHL, and NFL.
 -   `r pkg("nbapalettes")` contains color palettes inspired by NBA team jersey colors.
@@ -158,6 +165,7 @@ Contributions are always welcome, and encouraged -- please see the linked GitHub
 -   `r pkg("injurytools")` provides functionality for analyzing, visualizing, and modeling sports injuries.
 -   `r pkg("ISAR")` contains datasets used in the textbook [*Introduction to Sports Analytics using R*](https://www.prospectpressvt.com/textbooks/elmore-sports-analytics).
 -   `r pkg("usportsR")` provides tools for extracting and analyzing [U Sports](https://en.usports.ca) data.
+-   `r pkg("CUNYsports")` offers athletics data from the City University of New York (CUNY).
 -   `r pkg("PPCSexRx")` A clinical decision support system for sub-symptom threshold aerobic exercise (SSTAE) prescription in adolescents with persistent post-concussion symptoms (PPCS) Li (2026) (`r doi("10.17605/osf.io/kvuf6")`). 
 
 ###  Modeling
